@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leader Move Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>7 Wonders Duel Solo</h1>
+
+        <!-- Selection Screen -->
+        <div id="selectionScreen">
+
+            <h2>Choose Your Leader</h2>
+
+            <select id="leaderSelect">
+                <option value="">-- Select Leader --</option>
+                <option value="Hammurabi">Hammurabi</option>
+                <option value="Cleopatra">Cleopatra</option>
+                <option value="Caesar">Caesar</option>
+                <option value="Aristotle">Aristotle</option>
+                <option value="Bilkis">Bilkis</option>
+            </select>
+
+            <button id="startBtn" onclick="startGame()">
+                START GAME
+            </button>
+
+        </div>
+
+
+        <!-- Game Screen -->
+        <div id="gameScreen" class="hidden">
+
+            <div class="game-area">
+
+                <div class="image-section">
+                    <h2 id="leaderName"></h2>
+                    <img id="leaderImage" src="" alt="Leader">
+                </div>
+
+                <div class="image-section">
+                    <h2>Current Move</h2>
+                    <img id="moveImage" src="" alt="Current Move">
+                </div>
+
+            </div>
+
+            <div class="buttons">
+                <button id="moveBtn" onclick="nextMove()">
+                    MOVE
+                </button>
+
+                <button id="endBtn" onclick="endGame()">
+                    END GAME
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
